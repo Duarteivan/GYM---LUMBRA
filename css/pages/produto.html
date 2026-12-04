@@ -1,0 +1,99 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Produto — LUMBRA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages/product.css">
+
+  <script type="module" src="../assets/js/pages/product.js"></script>
+</head>
+
+<body>
+
+  <div class="announcement">
+    FRETE GRÁTIS A PARTIR DE R$ 299
+    <span>·</span>
+    MOVA-SE SEM LIMITES
+  </div>
+
+  <header class="site-header">
+
+    <a class="wordmark" href="../index.html">
+      LUMBRA<span>®</span>
+    </a>
+
+    <button
+      class="mobile-menu-toggle"
+      type="button"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="masculino.html">Masculino</a>
+      <a href="feminino.html">Feminino</a>
+      <a href="../index.html#novidades">Novidades</a>
+      <a href="sobre.html">Nossa essência</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <a class="header-link" href="busca.html">
+        Buscar
+      </a>
+
+      <a class="cart-link" href="sacola.html">
+        Sacola
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <div
+      class="section product-detail"
+      data-product-detail
+    >
+      <p>Carregando produto...</p>
+    </div>
+
+    <section class="section" style="padding-top: 0">
+
+      <p class="eyebrow eyebrow--dark">
+        VOCÊ TAMBÉM PODE GOSTAR
+      </p>
+
+      <div
+        class="product-grid"
+        data-related-products
+      ></div>
+
+    </section>
+
+  </main>
+
+  <div data-site-footer></div>
+
+</body>
+</html>

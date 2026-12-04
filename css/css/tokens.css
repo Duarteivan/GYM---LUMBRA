@@ -1,0 +1,6 @@
+:root{
+  --color-ink:#11120f;--color-paper:#f3f2ed;--color-white:#fff;--color-muted:#777971;
+  --color-line:#deded7;--color-lime:#d7ff3f;--font-body:"DM Sans",Arial,sans-serif;
+  --font-display:"Barlow Condensed",Impact,sans-serif;--content-width:1440px;
+  --space-section:clamp(64px,8vw,112px);--radius:2px;
+}
