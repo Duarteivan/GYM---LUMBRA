@@ -1,0 +1,105 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Sacola — LUMBRA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages/cart.css">
+
+  <script type="module" src="../assets/js/pages/cart.js"></script>
+</head>
+
+<body>
+
+  <div class="announcement">
+    FRETE GRÁTIS A PARTIR DE R$ 299
+    <span>·</span>
+    MOVA-SE SEM LIMITES
+  </div>
+
+  <header class="site-header">
+
+    <a class="wordmark" href="../index.html">
+      LUMBRA<span>®</span>
+    </a>
+
+    <button
+      class="mobile-menu-toggle"
+      type="button"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="masculino.html">Masculino</a>
+      <a href="feminino.html">Feminino</a>
+      <a href="../index.html#novidades">Novidades</a>
+      <a href="../index.html#manifesto">Nossa essência</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <a class="header-link" href="busca.html">
+        Buscar
+      </a>
+
+      <a class="header-link" href="favoritos.html">
+        Favoritos
+      </a>
+
+      <a class="cart-link" href="sacola.html">
+        Sacola
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+
+    </div>
+
+  </header>
+
+  <main class="cart-page section">
+
+    <p class="eyebrow eyebrow--dark">
+      SEU PRÓXIMO TREINO COMEÇA AQUI
+    </p>
+
+    <h1>
+      SUA SACOLA<span>.</span>
+    </h1>
+
+    <div class="cart-layout">
+
+      <section
+        class="cart-items"
+        data-cart-items
+      ></section>
+
+      <aside
+        class="cart-summary"
+        data-cart-summary
+      ></aside>
+
+    </div>
+
+  </main>
+
+  <div data-site-footer></div>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Buscar produtos — LUMBRA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../assets/css/tokens.css">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages/catalog.css">
+
+    <script type="module" src="../assets/js/pages/search.js"></script>
+</head>
+
+<body>
+    <div class="announcement">
+        FRETE GRÁTIS A PARTIR DE R$ 299
+        <span>·</span>
+        MOVA-SE SEM LIMITES
+    </div>
+
+    <header class="site-header">
+        <a class="wordmark" href="../index.html">
+            LUMBRA<span>®</span>
+        </a>
+
+        <button
+            class="mobile-menu-toggle"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+        <nav class="main-nav">
+            <a href="masculino.html">Masculino</a>
+            <a href="feminino.html">Feminino</a>
+            <a href="../index.html#novidades">Novidades</a>
+            <a href="sobre.html">Nossa essência</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="header-link" href="busca.html">Buscar</a>
+
+            <a class="cart-link" href="sacola.html">
+                Sacola
+                <span class="cart-count" data-cart-count>0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow eyebrow--dark">
+                ENCONTRE SUA PRÓXIMA PEÇA
+            </p>
+
+            <h1>
+                BUSCAR<br>
+                NA LUMBRA.
+            </h1>
+
+            <form class="search-form" data-search-form>
+                <input
+                    type="search"
+                    name="q"
+                    placeholder="Digite produto, categoria ou palavra-chave..."
+                    aria-label="Buscar produtos"
+                >
+
+                <button>
+                    BUSCAR ↗
+                </button>
+            </form>
+        </section>
+
+        <section class="section" style="padding-top: 15px;">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow eyebrow--dark">
+                        RESULTADOS
+                    </p>
+
+                    <h2 data-results-title>
+                        EXPLORE A COLEÇÃO.
+                    </h2>
+                </div>
+            </div>
+
+            <div class="product-grid" data-search-results></div>
+        </section>
+    </main>
+
+    <div data-site-footer></div>
+</body>
+</html>
