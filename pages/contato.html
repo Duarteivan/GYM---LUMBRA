@@ -1,146 +1,158 @@
-
 <!doctype html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Contato — LUMBRA</title>
+  <title>Contato — LUMBRA</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet"
-    >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
 
-    <link rel="stylesheet" href="../assets/css/tokens.css">
-    <link rel="stylesheet" href="../assets/css/base.css">
-    <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
 
-    <script type="module" src="../assets/js/pages/contact.js"></script>
+  <script type="module" src="../js/pages/contact.js"></script>
 </head>
 
 <body>
-    <div class="announcement">
-        FRETE GRÁTIS A PARTIR DE R$ 299
-        <span>·</span>
-        MOVA-SE SEM LIMITES
+
+  <div class="announcement">
+    FRETE GRÁTIS A PARTIR DE R$ 299
+    <span>·</span>
+    MOVA-SE SEM LIMITES
+  </div>
+
+  <header class="site-header">
+
+    <a class="wordmark" href="../index.html">
+      LUMBRA<span>®</span>
+    </a>
+
+    <button
+      class="mobile-menu-toggle"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+
+    <nav class="main-nav">
+      <a href="masculino.html">Masculino</a>
+      <a href="feminino.html">Feminino</a>
+      <a href="../index.html#novidades">Novidades</a>
+      <a href="sobre.html">Nossa essência</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-link" href="busca.html">Buscar</a>
+
+      <a class="cart-link" href="sacola.html">
+        Sacola
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
     </div>
 
-    <header class="site-header">
-        <a class="wordmark" href="../index.html">
-            LUMBRA<span>®</span>
-        </a>
+  </header>
 
-        <button
-            class="mobile-menu-toggle"
-            aria-label="Abrir menu"
-            aria-expanded="false"
-        >
-            ☰
-        </button>
+  <main class="section">
 
-        <nav class="main-nav">
-            <a href="masculino.html">Masculino</a>
-            <a href="feminino.html">Feminino</a>
-            <a href="../index.html#novidades">Novidades</a>
-            <a href="sobre.html">Nossa essência</a>
-        </nav>
+    <p class="eyebrow eyebrow--dark">
+      ESTAMOS AQUI PARA AJUDAR
+    </p>
 
-        <div class="header-actions">
-            <a class="header-link" href="busca.html">Buscar</a>
+    <h1 style="font: 900 clamp(60px, 9vw, 100px)/.85 var(--font-display); margin: 15px 0 40px;">
+      FALE COM<br>
+      A LUMBRA<span style="color: var(--color-lime);">.</span>
+    </h1>
 
-            <a class="cart-link" href="sacola.html">
-                Sacola
-                <span class="cart-count" data-cart-count>0</span>
-            </a>
-        </div>
-    </header>
+    <div class="contact-grid">
 
-    <main class="section">
-        <p class="eyebrow eyebrow--dark">
-            ESTAMOS AQUI PARA AJUDAR
+      <div class="info-content">
+
+        <h2>CONTE COM A GENTE.</h2>
+
+        <p>
+          Tem dúvidas sobre tamanhos, pedidos ou produtos?
+          Envie sua mensagem pelo formulário. Esta versão é
+          demonstrativa e ainda não envia mensagens para um servidor.
         </p>
 
-        <h1 style="font: 900 clamp(60px, 9vw, 100px)/.85 var(--font-display); margin: 15px 0 40px;">
-            FALE COM<br>
-            A LUMBRA<span style="color: var(--color-lime);">.</span>
-        </h1>
+        <p>
+          <strong>Atendimento:</strong><br>
+          Segunda a sexta · 9h às 18h
+        </p>
 
-        <div class="contact-grid">
-            <div class="info-content">
-                <h2>CONTE COM A GENTE.</h2>
+        <p>
+          <strong>E-mail:</strong><br>
+          adicione-seu-email@seudominio.com
+        </p>
 
-                <p>
-                    Tem dúvidas sobre tamanhos, pedidos ou produtos?
-                    Envie sua mensagem pelo formulário. Esta versão é
-                    demonstrativa e ainda não envia mensagens para um servidor.
-                </p>
+      </div>
 
-                <p>
-                    <strong>Atendimento:</strong><br>
-                    Segunda a sexta · 9h às 18h
-                </p>
+      <form class="contact-form" data-contact-form>
 
-                <p>
-                    <strong>E-mail:</strong><br>
-                    adicione-seu-email@seudominio.com
-                </p>
-            </div>
+        <label>
+          SEU NOME
+          <input
+            name="name"
+            required
+            placeholder="Nome completo"
+          >
+        </label>
 
-            <form class="contact-form" data-contact-form>
-                <label>
-                    SEU NOME
-                    <input
-                        name="name"
-                        required
-                        placeholder="Nome completo"
-                    >
-                </label>
+        <label>
+          SEU E-MAIL
+          <input
+            name="email"
+            type="email"
+            required
+            placeholder="voce@email.com"
+          >
+        </label>
 
-                <label>
-                    SEU E-MAIL
-                    <input
-                        name="email"
-                        type="email"
-                        required
-                        placeholder="voce@email.com"
-                    >
-                </label>
+        <label>
+          ASSUNTO
+          <input
+            name="subject"
+            required
+            placeholder="Como podemos ajudar?"
+          >
+        </label>
 
-                <label>
-                    ASSUNTO
-                    <input
-                        name="subject"
-                        required
-                        placeholder="Como podemos ajudar?"
-                    >
-                </label>
+        <label>
+          MENSAGEM
+          <textarea
+            name="message"
+            required
+            placeholder="Escreva sua mensagem..."
+          ></textarea>
+        </label>
 
-                <label>
-                    MENSAGEM
-                    <textarea
-                        name="message"
-                        required
-                        placeholder="Escreva sua mensagem..."
-                    ></textarea>
-                </label>
+        <button class="button button--lime" type="submit">
+          ENVIAR MENSAGEM ↗
+        </button>
 
-                <button class="button button--lime" type="submit">
-                    ENVIAR MENSAGEM ↗
-                </button>
+        <p
+          class="form-feedback"
+          data-contact-feedback
+          aria-live="polite"
+        ></p>
 
-                <p
-                    class="form-feedback"
-                    data-contact-feedback
-                    aria-live="polite"
-                ></p>
-            </form>
-        </div>
-    </main>
+      </form>
 
-    <div data-site-footer></div>
+    </div>
+
+  </main>
+
+  <div data-site-footer></div>
+
 </body>
 </html>
